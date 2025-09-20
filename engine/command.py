@@ -25,7 +25,7 @@ def takecommand():
     try:
         print("Recognizing...")
         eel.DisplayMessage("Recognizing...")
-        query = r.recognize_google(audio, language='en-ind')
+        query = r.recognize_google(audio, language='en-in')
         print(f"User said: {query}")
         eel.DisplayMessage(f"You said: {query}")
         speak(f"You said: {query}")
